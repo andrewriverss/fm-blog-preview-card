@@ -1,0 +1,208 @@
+@font-face {
+    font-family: "Figtree";
+    src: url(./assets/fonts/Figtree-VariableFont_wght.ttf);
+}
+
+:root {
+    --yellow: #f4d04e;
+    --white: #ffffff;
+    --gray-500: #6b6b6b;
+    --gray-950: #121212;
+}
+
+/* -----CSS RESET----- */
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Remove default margin and padding for all elements */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Prevent font size inflation */
+html {
+    -moz-text-size-adjust: none;
+    -webkit-text-size-adjust: none;
+    text-size-adjust: none;
+}
+
+/* Remove default margin in favour of better control in authored CSS */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd {
+    margin-block-end: 0;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role='list'],
+ol[role='list'] {
+    list-style: none;
+}
+
+/* Set core body defaults */
+body {
+    min-height: 100vh;
+    line-height: 1.5;
+}
+
+/* Set shorter line heights on headings and interactive elements */
+h1,
+h2,
+h3,
+h4,
+button,
+input,
+label {
+    line-height: 1.1;
+}
+
+/* Balance text wrapping on headings */
+h1,
+h2,
+h3,
+h4 {
+    text-wrap: balance;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+    text-decoration-skip-ink: auto;
+    color: currentColor;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+    max-width: 100%;
+    display: block;
+}
+
+/* Inherit fonts for inputs and buttons */
+input,
+button,
+textarea,
+select {
+    font-family: inherit;
+    font-size: inherit;
+}
+
+/* Make sure textareas without a rows attribute are not tiny */
+textarea:not([rows]) {
+    min-height: 10em;
+}
+
+/* Anything that has been anchored to should have extra scroll margin */
+:target {
+    scroll-margin-block: 5ex;
+}
+/* -----CSS RESET----- */
+
+body {
+    font-family: "Figtree";
+    font-weight: 400;
+    color: var(--gray-950);
+    text-align: left;
+    background-color: var(--yellow);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+}
+
+.blog-card {
+    width: 100%;
+    max-width: 24rem;
+    height: clamp(31.25rem, 30.7386rem + 2.2727vw, 32.5rem); /* min 500px, max 520px */
+    background-color: var(--white);
+    border: 1px solid var(--gray-950);
+    border-radius: 20px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 8px 8px 0 0 var(--gray-950);
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.card-header {
+    height: 12.5rem;
+    overflow: hidden;
+}
+
+.card-header img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.875rem;
+}
+
+.card-body span {
+    display: block;
+    width: fit-content;
+    font-weight: 800;
+    font-size: clamp(0.75rem, 0.6989rem + 0.2273vw, 0.875rem); /* min 12px, max 14px */
+    background-color: var(--yellow);
+    padding: 0.25rem 0.75rem;
+    border-radius: 4px;
+}
+
+.card-body time {
+    font-size: clamp(0.75rem, 0.6989rem + 0.2273vw, 0.875rem); /* min 12px, max 14px */
+}
+
+.card-body h2 a {
+    text-decoration: none;
+    color: var(--gray-950);
+    font-size: clamp(1.25rem, 1.1477rem + 0.4545vw, 1.5rem); /* min 20px, max 24px */
+    font-weight: 800;
+}
+
+.card-body h2 a:hover {
+    color: var(--yellow);
+}
+
+.card-body p {
+    color: var(--gray-500);
+    font-size: clamp(0.875rem, 0.8239rem + 0.2273vw, 1rem); /* min 14px, max 16px */
+}
+
+.card-footer {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.card-footer img {
+    max-width: 2rem;
+    display: block;
+}
+
+.card-footer p {
+    font-size: 0.875rem;
+    font-weight: 800;
+}
