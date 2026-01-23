@@ -119,7 +119,7 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 1.5rem;
+    padding: clamp(1rem, 0.7955rem + 0.9091vw, 1.5rem); /* min 16px, max 24px */
 }
 
 .blog-card {
