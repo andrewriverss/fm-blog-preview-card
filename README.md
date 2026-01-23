@@ -24,8 +24,8 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL: [Solution URL here](https://www.frontendmentor.io/solutions/blog-preview-card-T-enWC1ETG)
-- Live Site URL: [Live site URL here](https://andrewriverss.github.io/fm-blog-preview-card/)
+- Solution URL: [here](https://www.frontendmentor.io/solutions/blog-preview-card-T-enWC1ETG)
+- Live Site URL: [here](https://andrewriverss.github.io/fm-blog-preview-card/)
 
 ## My process
 
@@ -38,10 +38,10 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
 
 ### What I learned
 
-For this project I've learn that using a semantic HTML element like time and his attribute datetime is a powerful way to make better websites in terms of SEO and accessibility. Also I've learn about the flexibility of the CSS clamp function, using it not only for font sizes but also for the height of the blog card itself.
+For this project I've learn new ways to improve the Accessibility in the website and also that the use of semantic html elements like time combine with his attribute datetime is a powerful way to make better websites in terms of SEO. Also I've learn about the flexibility of the css clamp function, using it not only for font sizes but also for the height of the blog card itself.
 
 ```html
-<time datetime="2023-12-21">Published 21 Dec 2023</time>
+<time datetime="2023-12-21" aria-label="December 21, 2023">21 Dec 2023</time>
 ```
 ```css
 .blog-card {
